@@ -1,0 +1,2 @@
+
+Voici la première page d'accueil de ce projet d'analyse de données en sciences historiques, centrée sur l'analyse de données de populations d'archéologues. J'ai pour objectif de poursuivre mon apprentissage de la préparation et manipulations de données en se basant sur un panel récupéré en ligne via le site internet [dbpedia.org ](https://dbpedia.org/sparql). Ces données seront traitées et ordonnées via un environnement Python. 
